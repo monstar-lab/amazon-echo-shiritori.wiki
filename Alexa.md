@@ -1,14 +1,14 @@
 ## Intentの種類
-- LaunchRequest
+- LaunchRequest  
   常に新しいセッションを開始
 
-- IntentRequest
+- IntentRequest  
   新しいセッションを開始するか、または既存のセッションを継続
 
-- SessionEndedRequest
+- SessionEndedRequest  
 　　　　開いていたセッションが閉じる
   
-  - 終了方法
+  - 終了方法  
     - ユーザーが「終了して」と言った場合。
     - ユーザーが応答しなかった場合。
     - はユーザーが、端末によるユーザーの応答聞き取り中に、音声インターフェースに定義されているインテントと一致しない言葉を発した場合。
