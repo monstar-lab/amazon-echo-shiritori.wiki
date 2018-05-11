@@ -21,5 +21,5 @@ Alexaとしりとりゲーム
         - カスタム[]()  
     - <font color="Red">注意</font>
 
-- [シーケンス図](images/シーケンス図.pdf)
+- [シーケンス図](https://github.com/monstar-lab/amazon-echo-shiritori/wiki/images/シーケンス図.pdf)
 
