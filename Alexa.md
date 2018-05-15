@@ -46,37 +46,7 @@
 
 
 - スロット
-```
-{
-	"request": {
-		"type": "IntentRequest",
-		"requestId": "string",
-		"timestamp": "datetime",
-		"locale": "local",
-		"intent": {
-			"name": "ShiritoriIntent",
-			"confirmationStatus": "NONE",
-			"slots": {
-				"shiritoriword": {
-					"name": "shiritoriword",
-					"value": "椰子",
-					"resolutions": {
-						"resolutionsPerAuthority": [
-							{
-								"authority": "",
-								"status": {
-									"code": ""
-								}
-							}
-						]
-					},
-					"confirmationStatus": "NONE"
-				}
-			}
-		}
-	}
-}
-```
+![スロットJSON](https://github.com/monstar-lab/amazon-echo-shiritori/wiki/images/slots.png)
 
 ## スキル作成
 ## 対話モデル作成
