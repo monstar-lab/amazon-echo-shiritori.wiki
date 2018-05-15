@@ -46,7 +46,7 @@
 
 
 - スロット  
-  <img src="https://github.com/monstar-lab/amazon-echo-shiritori/wiki/images/slots.png" width= "70px"/>
+  <img src="https://github.com/monstar-lab/amazon-echo-shiritori/wiki/images/slots.png" width= "130px"/>
 
 
 ## スキル作成
