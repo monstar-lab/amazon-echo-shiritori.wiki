@@ -46,7 +46,7 @@
 
 
 - スロット
-![スロットJSON](https://github.com/monstar-lab/amazon-echo-shiritori/wiki/images/slots.png)
+![スロットJSON](https://github.com/monstar-lab/amazon-echo-shiritori/wiki/images/slots.png =200x)
 
 ## スキル作成
 ## 対話モデル作成
