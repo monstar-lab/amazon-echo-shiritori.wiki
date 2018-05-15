@@ -63,15 +63,9 @@
 					"resolutions": {
 						"resolutionsPerAuthority": [
 							{
-<<<<<<< HEAD
 								"authority": "",
 								"status": {
 									"code": ""
-=======
-								"authority": "amzn1.er-authority.echo-sdk.amzn1.ask.skill.a49da917-d13d-4daf-9ac5-7eca458d2e43.shiritoriWordType",
-								"status": {
-									"code": "ER_SUCCESS_NO_MATCH"
->>>>>>> c21cb9441d0e7e0c7c452077395b53f371540336
 								}
 							}
 						]
