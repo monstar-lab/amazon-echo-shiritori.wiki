@@ -104,27 +104,28 @@
 ### 公開せずに実機操作
 
 1. アイコンが必須(二つのサイズ)
-  - 108x108ピクセルpng
-  - 512x512ピクセルpng
+    - 108x108ピクセルpng
+    - 512x512ピクセルpng
 
-2. コンソル
-  申請する際に不備ある場合は申請ページを参照そこにエラー情報が記載されている
-  - 公開するストアを選んで、公開するスキルの基本情報を入力  
-    <img src="https://github.com/monstar-lab/amazon-echo-shiritori/wiki/images/test1.png" width= "400px"/>
-  - アプリのプライバシとコンプライアンス（全ての項目は必須入力）  
-    <img src="https://github.com/monstar-lab/amazon-echo-shiritori/wiki/images/test2.png" width= "400px"/>
-  - アプリの公開範囲、スキルをテストするアカウントのメールアドレスを追加および地域  
-     <img src="https://github.com/monstar-lab/amazon-echo-shiritori/wiki/images/test3.png" width= "400px"/>
-  - 入力されたものが問題なかったら下記画面になる。スキル公開しない場合審査申請を押さない  
-    <img src="https://github.com/monstar-lab/amazon-echo-shiritori/wiki/images/test4.png" width= "400px"/>
+2. コンソル  
+    申請する際に不備ある場合は申請ページを参照そこにエラー情報が記載されている  
+    - 公開するストアを選んで、公開するスキルの基本情報を入力  
+      <img src="https://github.com/monstar-lab/amazon-echo-shiritori/wiki/images/test1.png" width= "400px"/>
+    - アプリのプライバシとコンプライアンス（全ての項目は必須入力）  
+      <img src="https://github.com/monstar-lab/amazon-echo-shiritori/wiki/images/test2.png" width= "400px"/>
+    - アプリの公開範囲、スキルをテストするアカウントのメールアドレスを追加および地域  
+      <img src="https://github.com/monstar-lab/amazon-echo-shiritori/wiki/images/test3.png" width= "400px"/>
+    - 入力されたものが問題なかったら下記画面になる。スキル公開しない場合審査申請を押さない  
+      <img src="https://github.com/monstar-lab/amazon-echo-shiritori/wiki/images/test4.png" width= "400px"/>
 
 3. Amazon Alexaアプリ
-  - 有効なスキルを選択  
-    <img src="https://github.com/monstar-lab/amazon-echo-shiritori/wiki/images/app1.png" width= "400px"/>
-  - 作ったスキル名で検索  
-    <img src="https://github.com/monstar-lab/amazon-echo-shiritori/wiki/images/app2.png" width= "400px"/>
-  - スキルを有効する  
-    <img src="https://github.com/monstar-lab/amazon-echo-shiritori/wiki/images/app3.png" width= "400px"/>
+    - 有効なスキルを選択  
+      <img src="https://github.com/monstar-lab/amazon-echo-shiritori/wiki/images/app1.png" width= "400px"/>
+    - 作ったスキル名で検索  
+      <img src="https://github.com/monstar-lab/amazon-echo-shiritori/wiki/images/app2.png" width= "400px"/>
+    
+    - スキルを有効する  
+      <img src="https://github.com/monstar-lab/amazon-echo-shiritori/wiki/images/app3.png" width= "400px"/>
 
 
 
