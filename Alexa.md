@@ -1,4 +1,59 @@
-### 参考になれるサイト紹介(サンプルはnode.js、Goのサンプルは後述)
+### 用語
+- 呼び出し名（Invocation name）  
+  そのスキルを呼び出す名前
+
+- インテント（Intent）  
+  そのスキルにたいするユーザーの意図、もしくは実行できるアクションの定義
+
+- サンプル発話(Sample Utterances)  
+  各インテントに対して定義する、それを呼び出す発話サンプルの文字列。
+
+- スロット(Slots)  
+  インテントに渡せる引数
+
+### 基本概念
+- Request
+  - Request Type
+    - LaunchRequest 
+      Skillを開くだけのアクション
+
+    - IntentRequest  
+      特定のIntentを呼び出すアクション
+
+    - SessionEndedRequest
+      - エラーが発生した場合
+      - Skillを終了、キャンセルするアクション
+  
+  - [公式ページ](https://developer.amazon.com/ja/docs/custom-skills/handle-requests-sent-by-alexa.html#launchrequest) 
+
+- Response
+  - outputSpeech  
+    ユーザーに対して出力する音声を含むオブジェクト
+    - 下記パラメータは必須
+      - **type**   
+        出力する音声のタイプを含む文字列
+
+        - PlainText  
+          ユーザーに対して出力する音声を含む文字列です。
+            	  	
+        - SSML   
+          ユーザーに対して出力する、[SSMLでマークアップされた](https://developer.amazon.com/ja/docs/custom-skills/speech-synthesis-markup-language-ssml-reference.html)テキストを含む文字列
+
+      - **card**  
+        Amazon Alexaアプリに出力するためのカードを含むオブジェクト
+
+      - **reprompt**   
+        再プロンプトが必要な場合に使用するoutputSpeechを含むオブジェクト
+
+      - **shouldEndSession**  
+        Alexaが応答を話した後にセッションを終了する必要がある場合はtrueに、セッションをアクティブのままにする必要がある場合はfalseにするブール値です。これを指定しない場合、デフォルト値はtrueです。
+        
+  
+
+### 参考になれるサイト紹介
+- [Amazon Echo (Alexa) のSkillの開発に必要な基本概念](https://qiita.com/chroju/items/3f30fe424df36e4b4d80#request)
+ 
+
 - [Alexaスキルを実装トレーニング](https://developer.amazon.com/ja/alexa-skills-kit/training/building-a-skill)
  
   - [初めてのスキル開発](https://developer.amazon.com/ja/alexa-skills-kit/training/building-a-skill#%E7%AC%AC1%E5%9B%9E%20%E5%88%9D%E3%82%81%E3%81%A6%E3%81%AE%E3%82%B9%E3%82%AD%E3%83%AB%E9%96%8B%E7%99%BA)
@@ -11,9 +66,6 @@
     - 対話モデルの仕組み
     - インテント
     - スロット
-      - **スロット**とは    
-        プログラミングにおける変数のようなもので、ユーザーの発話内容を取得することできる
-
       - [スロットリファレンス](https://developer.amazon.com/ja/docs/custom-skills/custom-interaction-model-reference.html)
       
       - JSON構造  
@@ -21,13 +73,14 @@
 
       - スロットタイプ  
         スロットには標準タイプいくがあると
-        - 標準タイプ[スロットタイプリファレンス](https://developer.amazon.com/ja/docs/custom-skills/slot-type-reference.html)
-        - カスタム[]()  
-          - カスタムスロットタイプ名には英字のみ
-          - 
-    
-      - <font color="Red">注意</font>
+        - 標準タイプ  
+          [スロットタイプリファレンス](https://developer.amazon.com/ja/docs/custom-skills/slot-type-reference.html)
 
+        - カスタム[]()  
+          - []()
+          - カスタムスロットタイプ名には英字のみ
+          - 50,000個までのカスタムスロットタイプの値を指定できる
+      
   
   - [音声ユーザーインターフェースの設計](https://developer.amazon.com/ja/blogs/alexa/post/cddf2434-42ee-422f-886d-5be9c36dba14/jp-training-chapter3)
     - 音声ユーザーインターフェースの設計
@@ -48,78 +101,30 @@
     
   - [スキルの審査と公開](https://developer.amazon.com/ja/blogs/alexa/post/01cf37b8-cf81-4845-8523-41e69c252b95/jptraining6)
   
-      
-### Alexaのレスポンス
-- [参考URL](https://developer.amazon.com/ja/docs/custom-skills/request-and-response-json-reference.html)
-- レスポンス
-- Response オブジェクト
-    - outputSpeech
-      - ユーザーに対して出力する音声を含むオブジェクト
-      - 下記パラメータは必須
-        - **<font color="OrangeRed">type</font>**   
-          出力する音声のタイプを含む文字列
+### 公開せずに実機操作
 
-          - PlainText  
-            ユーザーに対して出力する音声を含む文字列です。
-            	
-            	
-          - SSML 
-            ユーザーに対して出力する、[SSMLでマークアップされた](https://developer.amazon.com/ja/docs/custom-skills/speech-synthesis-markup-language-ssml-reference.html)テキストを含む文字列
+1. アイコンが必須(二つのサイズ)
+  - 108x108ピクセルpng
+  - 512x512ピクセルpng
 
-        - **<font color="OrangeRed">card</font>**  
-          Amazon Alexaアプリに出力するためのカードを含むオブジェクト
+2. コンソル
+  申請する際に不備ある場合は申請ページを参照そこにエラー情報が記載されている
+  - 公開するストアを選んで、公開するスキルの基本情報を入力  
+    <img src="https://github.com/monstar-lab/amazon-echo-shiritori/wiki/images/test1.png" width= "400px"/>
+  - アプリのプライバシとコンプライアンス（全ての項目は必須入力）  
+    <img src="https://github.com/monstar-lab/amazon-echo-shiritori/wiki/images/test2.png" width= "400px"/>
+  - アプリの公開範囲、スキルをテストするアカウントのメールアドレスを追加および地域  
+     <img src="https://github.com/monstar-lab/amazon-echo-shiritori/wiki/images/test3.png" width= "400px"/>
+  - 入力されたものが問題なかったら下記画面になる。スキル公開しない場合審査申請を押さない  
+    <img src="https://github.com/monstar-lab/amazon-echo-shiritori/wiki/images/test4.png" width= "400px"/>
 
-        - **<font color="OrangeRed">reprompt</font>**   
-          再プロンプトが必要な場合に使用するoutputSpeechを含むオブジェクト
+3. Amazon Alexaアプリ
+  - 有効なスキルを選択  
+    <img src="https://github.com/monstar-lab/amazon-echo-shiritori/wiki/images/app1.png" width= "400px"/>
+  - 作ったスキル名で検索  
+    <img src="https://github.com/monstar-lab/amazon-echo-shiritori/wiki/images/app2.png" width= "400px"/>
+  - スキルを有効する  
+    <img src="https://github.com/monstar-lab/amazon-echo-shiritori/wiki/images/app3.png" width= "400px"/>
 
-        - **<font color="OrangeRed">shouldEndSession</font>**  
-          Alexaが応答を話した後にセッションを終了する必要がある場合はtrueに、セッションをアクティブのままにする必要がある場合はfalseにするブール値です。これを指定しない場合、デフォルト値はtrueです。
 
-### GoでAlexaスキル開発
-- [GoでAlexaスキルを開発したサンプル記事](https://qiita.com/yamaryu0508/items/57c0aea47f97a6b76335)
-  - ディクトリ構造
-    - 
 
-- サンプルAlexaスキル作成方法(Amazon アカウント作成含め)
-  [初めてのスキル開発](https://developer.amazon.com/ja/alexa-skills-kit/training/building-a-skill)
-
-- 対話モデル(スロット使ってカスタムインテントを作成) 
-    - **スロット**とは    
-      プログラミングにおける変数のようなもので、ユーザーの発話内容を取得することできる
-    - JSON構造
-      <img src="https://github.com/monstar-lab/amazon-echo-shiritori/wiki/images/slots.png" width= "400px"/>
-
-    - スロットタイプ
-        スロットには標準タイプいくがあると
-        - 標準タイプ[スロットタイプリファレンス](https://developer.amazon.com/ja/docs/custom-skills/slot-type-reference.html)
-        - カスタム[]()  
-          - カスタムスロットタイプ名には英字のみ
-          - 
-    
-    - <font color="Red">注意</font>
-
-### 知るべきこと
-- Intent
-  - Intentとは  
-     Alexaから送信されるリクエストタイプ
-
-  - タイプ
-    - **<font color="OrangeRed">LaunchRequest</font>**   
-      常に新しいセッションを開始
-
-    - **<font color="OrangeRed">IntentRequest</font>**  
-      新しいセッションを開始するか、または既存のセッションを継続
-
-    - **<font color="OrangeRed">SessionEndedRequest</font>**  
-      開いていたセッションが閉じる
-    
-    - パラメータ[参考]()
-    - 
-    - 終了方法  
-      - ユーザーが「終了して」と言った場合。
-      - ユーザーが応答しなかった場合。
-      - ユーザーが、端末によるユーザーの応答聞き取り中に、  
-        音声インターフェースに定義されているインテントと一致しない言葉を発した場合。
-      - エラーが発生した場合。
-
-  - [Intent](https://developer.amazon.com/ja/docs/custom-skills/handle-requests-sent-by-alexa.html#launchrequest)
