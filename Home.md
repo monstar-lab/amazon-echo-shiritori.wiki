@@ -65,12 +65,19 @@ Alexaとしりとりゲームしましょう。
 
 
 - [Dynamo](https://github.com/monstar-lab/amazon-echo-shiritori/wiki/DynamoDB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
-    - Scan
-    - Query
-    - データの検索
-    - データの削除
+    - 基本
+        - Scan
+        - Query
+    
+    - Go使ってDBと連携
+        - DBにアクセスするユーザー作成
+        - SDKのインストール
+        - インポート
+        - インスタンス生成
+        - データおよびテーブル操作
 
-
+    - 使用例
+    
 ### シーケンス図
 - [シーケンス図](https://github.com/monstar-lab/amazon-echo-shiritori/wiki/images/sequence.pdf)
 
