@@ -94,8 +94,7 @@
         - 標準タイプ  
           [スロットタイプリファレンス](https://developer.amazon.com/ja/docs/custom-skills/slot-type-reference.html)
 
-        - カスタム[]()  
-          - []()
+        - カスタム  
           - カスタムスロットタイプ名には英字のみ
           - 50,000個までのカスタムスロットタイプの値を指定できる
       
