@@ -1,25 +1,28 @@
 ### 基本概念
-- Scan
+- [Scan](https://docs.aws.amazon.com/ja_jp/amazondynamodb/latest/developerguide/Scan.html)
     - データ制限
          ```
-         1 回の Scan リクエストで、最大 1 MB のデータを取得できる
+         1 回の Scan リクエストで、最大 1 MB のデータを取得できる(※フィルタ式を評価する前に適用)
+
          ```
     - データにフィルタ式を適用して、結果をユーザーに返す前に絞り込むことができる
 - [Query](https://docs.aws.amazon.com/ja_jp/amazondynamodb/latest/developerguide/Query.html)
-    - フィルタ
-        - データ制限  
-        ```1 回の Query オペレーションで、最大 1 MB のデータを取得できます。この制限は、フィルタ式を評価する前に適用される```
+
+    - データ制限  
+        ```
+        1 回の Query オペレーションで、最大 1 MB のデータを取得できる(※フィルタ式を評価する前に適用される)
+        ```
         
-        -  パーティションキーまたはソートキーの属性を含めることはできない
+    -  パーティションキーまたはソートキーの属性を含めることはできない
 
-<!-- - [GetItemInput](https://qiita.com/ezaki/items/2a9f10c53d958070ca95) -->
-### DynamoDBの操作
-- [参考URL](https://docs.aws.amazon.com/ja_jp/amazondynamodb/latest/developerguide/WorkingWithDynamo.html) 
-
-### インストール
-- コマンド  
+### Go使ってDBと連携
+- IAMでユーザー作成（DBにアクセスできるロールを与える）
+    - [参考公式ページ](https://docs.aws.amazon.com/ja_jp/IAM/latest/UserGuide/id_users_create.html)
+ 
+- SDKインストール  
     `go get github.com/aws/aws-sdk-go`
-- import
+
+- インポートする
     ```
     import (
         "github.com/aws/aws-sdk-go/aws"
@@ -27,18 +30,15 @@
         "github.com/aws/aws-sdk-go/service/dynamodb"
     )
     ```
-### IAMでユーザー作成（DBにアクセスできるロールを与える）
-- [参考公式ページ](https://docs.aws.amazon.com/ja_jp/IAM/latest/UserGuide/id_users_create.html)
 
-### インスタンス作成
-- コード
+- インスタンス作成
     ```
     sess, err := session.NewSession()
 	    if err != nil {
 		panic(err)
 	    }
 	db := dynamodb.New(sess, &aws.Config{
-		Credentials: credentials.NewStaticCredentials(ACCESS_KEY_ID, SECRET_ACCESS_KEY, ""),
+		Credentials: credentials.NewStaticCredentials("<アクセスキー>", "<シークレットキー>", ""),//最後の引数は[セッショントークン]
 		Region:      aws.String(REGION), 
 	})
     ```
@@ -48,8 +48,17 @@
     - [その他(公式ページ)](https://docs.aws.amazon.com/ja_jp/general/latest/gr/rande.html)
 
 
+- [データおよびテーブル操作](https://qiita.com/ezaki/items/2a9f10c53d958070ca95)
+    - テーブル生成
+    - テーブル削除
+    - データを入れる
+    - データ更新
+    - データの検索
+    - データの削除
 
-### GoでDBのレスポンスを扱う場合
+### 使用例
+[参考](https://github.com/monstar-lab/amazon-echo-shiritori/blob/test/db/dbAccess.go)
+
 
 
 
