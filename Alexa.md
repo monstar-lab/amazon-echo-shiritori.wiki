@@ -41,7 +41,7 @@
     - outputSpeech
       - ユーザーに対して出力する音声を含むオブジェクト
       - 下記パラメータは必須
-        - `type`   
+        - **`type`**   
           出力する音声のタイプを含む文字列
 
           - PlainText  
@@ -51,13 +51,13 @@
           - SSML 
             ユーザーに対して出力する、[SSMLでマークアップされた](https://developer.amazon.com/ja/docs/custom-skills/speech-synthesis-markup-language-ssml-reference.html)テキストを含む文字列
 
-        - `card`  
+        - **`card`**  
           Amazon Alexaアプリに出力するためのカードを含むオブジェクト
 
-        - `reprompt`    
+        - **`reprompt`**   
           再プロンプトが必要な場合に使用するoutputSpeechを含むオブジェクト
 
-        - `shouldEndSession`  
+        - **`shouldEndSession`**  
           Alexaが応答を話した後にセッションを終了する必要がある場合はtrueに、セッションをアクティブのままにする必要がある場合はfalseにするブール値です。これを指定しない場合、デフォルト値はtrueです。
 
 
