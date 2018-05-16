@@ -1,4 +1,4 @@
-### 基本概念
+### 基本
 - [Scan](https://docs.aws.amazon.com/ja_jp/amazondynamodb/latest/developerguide/Scan.html)
     - データ制限
         >1 回の Scan リクエストで、最大 1 MB のデータを取得できる(※フィルタ式を評価する前に適用)
