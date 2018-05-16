@@ -46,7 +46,7 @@ Alexaとしりとりゲームしましょう。
 - Alexa Skill
 
 
-### 事前に知るべきこと
+### 事前に知るべき参考になること
 - [Alexa](https://github.com/monstar-lab/amazon-echo-shiritori/wiki/Alexa)
     - 用語
     - 基本概念
