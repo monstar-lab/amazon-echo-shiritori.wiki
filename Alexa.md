@@ -120,12 +120,12 @@
 
 3. Amazon Alexaアプリ
     - 有効なスキルを選択  
-      <img src="https://github.com/monstar-lab/amazon-echo-shiritori/wiki/images/app1.png" width= "400px"/>
+      <img src="https://github.com/monstar-lab/amazon-echo-shiritori/wiki/images/app1.png" height= "400px"/>
     - 作ったスキル名で検索  
-      <img src="https://github.com/monstar-lab/amazon-echo-shiritori/wiki/images/app2.png" width= "400px"/>
+      <img src="https://github.com/monstar-lab/amazon-echo-shiritori/wiki/images/app2.png" height= "400px"/>
     
     - スキルを有効する  
-      <img src="https://github.com/monstar-lab/amazon-echo-shiritori/wiki/images/app3.png" width= "400px"/>
+      <img src="https://github.com/monstar-lab/amazon-echo-shiritori/wiki/images/app3.png" height= "400px"/>
 
 
 
