@@ -24,14 +24,14 @@
       - [ダイアログモデル](https://developer.amazon.com/ja/docs/custom-skills/dialog-interface-reference.html)  
         ユーザーから複数の情報を聞き出す機能
 
-    - [データの保存](https://developer.amazon.com/ja/blogs/alexa/post/4144a8ea-7549-4c44-a4bd-e94cb93807ea/chapter4-jps)
+  - [データの保存](https://developer.amazon.com/ja/blogs/alexa/post/4144a8ea-7549-4c44-a4bd-e94cb93807ea/chapter4-jps)
       - DynamoDBとの連携
     
-    - [アカウントリンクとホームカード機能](https://developer.amazon.com/ja/blogs/alexa/post/6df1f491-30f5-4451-b0da-bcd8f0a06a5c/chapter5-jp)  
+  - [アカウントリンクとホームカード機能](https://developer.amazon.com/ja/blogs/alexa/post/6df1f491-30f5-4451-b0da-bcd8f0a06a5c/chapter5-jp)  
       Alexaスキルと外部のWebシステムとの連携に利用するアカウントリンクとホームカード
       - OAuth2連携
     
-    - [スキルの審査と公開](https://developer.amazon.com/ja/blogs/alexa/post/01cf37b8-cf81-4845-8523-41e69c252b95/jptraining6)
+  - [スキルの審査と公開](https://developer.amazon.com/ja/blogs/alexa/post/01cf37b8-cf81-4845-8523-41e69c252b95/jptraining6)
   
       
 ### Alexaのレスポンス
