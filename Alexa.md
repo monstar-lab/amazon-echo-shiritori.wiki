@@ -20,9 +20,27 @@
     - IntentRequest  
       特定のIntentを呼び出すアクション
 
-    - SessionEndedRequest
-      - エラーが発生した場合
-      - Skillを終了、キャンセルするアクション
+    - SessionEndedRequest  
+      エラーが発生した場合、Skillを終了、キャンセルするアクション
+      - パラメータ
+        - reason  (セッションが終了した理由)
+          - USER_INITIATED: ユーザーがセッションを終了
+          - ERROR: エラーのためにセッションが終了
+          - EXCEEDED_MAX_REPROMPTS: ユーザーの応答がないか、定義されたインテントに一致しなかかった
+
+        - error  (エラーに関する詳細情報)
+          - type  (発生したエラーのタイプ)
+            - INVALID_RESPONSE
+            - DEVICE_COMMUNICATION_ERROR
+            - INTERNAL_ERROR
+
+          - message  (詳細情報)
+        
+        - 注意  
+          - 定義は必須、定義されてない場合エラーになる(スキルからの応答に問題あります) 
+          - セッションが終了しているので、スキルから何らかのレスポンスを返すことは不可能
+
+      
   
   - [公式ページ](https://developer.amazon.com/ja/docs/custom-skills/handle-requests-sent-by-alexa.html#launchrequest) 
 
@@ -123,7 +141,7 @@
       <img src="https://github.com/monstar-lab/amazon-echo-shiritori/wiki/images/test4.png" width= "400px"/>
 
 3. Amazon Alexaアプリ  
-    アプリでスキルを有効にすることで実機でそのスキルを使える    
+    アプリでスキルを有効にすることで実機でそのスキルが使えるになる    
     
     - `有効なスキルを選択`  
       <img src="https://github.com/monstar-lab/amazon-echo-shiritori/wiki/images/app1.png" height= "400px"/>
