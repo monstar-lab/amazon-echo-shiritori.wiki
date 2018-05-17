@@ -17,7 +17,7 @@ Alexaとしりとりゲームしましょう。
 - 再開  
  「ゲームを再開」
 
-- スキルを使う方法(イメージ図)
+- スキルを使う方法(イメージ図)  
     <img src="https://github.com/monstar-lab/amazon-echo-shiritori/wiki/images/image.png" width= "400px"/>
 
   
