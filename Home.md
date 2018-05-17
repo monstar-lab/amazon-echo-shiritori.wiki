@@ -47,7 +47,7 @@ Alexaとしりとりゲームしましょう。
 - Alexa Skill
 
 
-### 事前に知るべき参考になること
+### 事前に知るべき、参考になること
 - [Alexa](https://github.com/monstar-lab/amazon-echo-shiritori/wiki/Alexa)
     - 用語
     - 基本概念
@@ -92,7 +92,7 @@ Alexaとしりとりゲームしましょう。
         - インスタンス生成
         - データおよびテーブル操作
 
-    - 使用例
+    - [使用例](https://github.com/monstar-lab/amazon-echo-shiritori/tree/test/db)
     
 ### シーケンス図
 - [シーケンス図](https://github.com/monstar-lab/amazon-echo-shiritori/wiki/images/sequence.pdf)
