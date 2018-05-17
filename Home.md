@@ -1,9 +1,6 @@
 ### GoでAlexaスキルを開発
 Alexaとしりとりゲームしましょう。
 
-### GoでAlexaスキル開発サンプル
-- [参考](https://github.com/monstar-lab/amazon-echo-shiritori/wiki/Go%E3%81%A7AlexaSkill%E9%96%8B%E7%99%BA)
-
 ### スキルルール
 - スキル呼び出し名  
  「しりとりスキル」
@@ -100,3 +97,5 @@ Alexaとしりとりゲームしましょう。
 ### シーケンス図
 - [シーケンス図](https://github.com/monstar-lab/amazon-echo-shiritori/wiki/images/sequence.pdf)
 
+### 簡単のAlexaスキル開発サンプル(Go)
+- [参考](https://github.com/monstar-lab/amazon-echo-shiritori/wiki/Go%E3%81%A7AlexaSkill%E9%96%8B%E7%99%BA)
