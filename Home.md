@@ -18,6 +18,7 @@ Alexaとしりとりゲームしましょう。
  「ゲームを再開」
 
 - スキルを使う方法(イメージ図)
+- 構成図
   
 
 ### 今回使う技術
@@ -59,9 +60,24 @@ Alexaとしりとりゲームしましょう。
     - 公開せずに実機操作（画像付き）
 
 
-- [Go]()
-    - Goの学習サイト
-    - Dynamoと連携仕方
+- Go
+    - [学び始めで参考になるサイト](https://qiita.com/takanorig/items/18f6409dd830cc76a086)
+        - 公式サイトの紹介
+        - リファレンス
+        - 環境構築
+        - IDE
+        - チュートリアル
+        - etc....
+    
+
+    - [AWS SDK for Go のドキュメント](https://aws.amazon.com/jp/documentation/sdk-for-go/)
+        - [開発者ガイド](https://docs.aws.amazon.com/ja_jp/sdk-for-go/v1/developer-guide/welcome.html)
+        - [APIリファレンス](https://docs.aws.amazon.com/sdk-for-go/api/)
+
+    - [GoでLambda関数作成](https://dev.classmethod.jp/cloud/aws/aws-lambda-supports-go/)
+   
+    - [スクレイピング](https://qiita.com/ryurock/items/b0466ad144f5e0555a95)
+        - [使用例](https://github.com/monstar-lab/amazon-echo-shiritori/tree/test/getWordList)
 
 
 - [Dynamo](https://github.com/monstar-lab/amazon-echo-shiritori/wiki/DynamoDB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
