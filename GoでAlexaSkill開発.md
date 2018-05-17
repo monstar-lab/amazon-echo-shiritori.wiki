@@ -22,3 +22,5 @@
 
 ### サンプルソースおよび実行手順
 - [サンプルソースおよび説明](https://github.com/monstar-lab/amazon-echo-shiritori/tree/goSample)
+  - 概要
+  - サンプルを動かす手順
