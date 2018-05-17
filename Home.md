@@ -7,7 +7,7 @@ Alexaとしりとりゲームしましょう。
 
 - しりとり  
  「では{単語}」という形で返答
-
+  
 - 中止   
  「しりとりゲームを中止」
 
@@ -18,7 +18,8 @@ Alexaとしりとりゲームしましょう。
  「ゲームを再開」
 
 - スキルを使う方法(イメージ図)
-- 構成図
+    <img src="https://github.com/monstar-lab/amazon-echo-shiritori/wiki/images/image.png" width= "400px"/>
+
   
 
 ### 今回使う技術
