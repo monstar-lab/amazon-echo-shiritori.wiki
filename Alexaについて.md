@@ -108,7 +108,7 @@
       
       - [ダイアログモデル](https://developer.amazon.com/ja/docs/custom-skills/dialog-interface-reference.html)  
         ユーザーから複数の情報を聞き出す機能   
-         - [実装する時参考になるページ]https://dev.classmethod.jp/cloud/alexa-dialog-model/
+        - [実装する時参考になるページ](https://dev.classmethod.jp/cloud/alexa-dialog-model/)
 
   - [データの保存](https://developer.amazon.com/ja/blogs/alexa/post/4144a8ea-7549-4c44-a4bd-e94cb93807ea/chapter4-jps)
       - DynamoDBとの連携
