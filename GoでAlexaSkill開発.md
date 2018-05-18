@@ -15,7 +15,7 @@
   - テスト実行
 
 ### 押さえとくポイント
- - Lambdaへのドリがーサービスから渡ってくる`event`オブジェクト([URL](https://github.com/aws/aws-lambda-go/tree/master/events))
+ - Lambdaへのトリガーサービスから渡ってくる`event`オブジェクト([URL](https://github.com/aws/aws-lambda-go/tree/master/events))
     
   - `event`オブジェクトにはAlexaのモデルは定義されてないため、自分で定義する必要がある
     - [カスタムスキルのJSONインターフェースのリファレンス](https://developer.amazon.com/ja/docs/custom-skills/request-and-response-json-reference.html)を参考にして、Alexaスキルのリクエストとレスポンスの構造体を準備([コピペで使える構造体を用意した](https://github.com/monstar-lab/amazon-echo-shiritori/tree/test/alexa))
