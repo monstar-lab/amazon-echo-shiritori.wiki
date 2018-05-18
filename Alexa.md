@@ -14,8 +14,8 @@
 ### 基本概念
 - Request
   - Request Type
-    - LaunchRequest 
-      Skillを開くだけのアクション
+    - LaunchRequest   
+      スキルを開くだけのアクション
 
     - IntentRequest  
       特定のIntentを呼び出すアクション
