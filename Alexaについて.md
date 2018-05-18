@@ -69,9 +69,9 @@
   
 
 ### 参考になれるサイト紹介
+- [Amazon Echo Alexaスキル 開発チュートリアル](https://qiita.com/zono_0/items/57247bed70dbe2b3ce28#%E3%83%86%E3%82%B9%E3%83%88%E3%82%B7%E3%83%9F%E3%83%A5%E3%83%AC%E3%83%BC%E3%82%BF)(めちゃ詳しく丁寧に教えてくれるサイト)
 - [Amazon Echo (Alexa) のSkillの開発に必要な基本概念](https://qiita.com/chroju/items/3f30fe424df36e4b4d80#request)
  
-
 - [Alexaスキルを実装トレーニング](https://developer.amazon.com/ja/alexa-skills-kit/training/building-a-skill)
  
   - [初めてのスキル開発](https://developer.amazon.com/ja/alexa-skills-kit/training/building-a-skill#%E7%AC%AC1%E5%9B%9E%20%E5%88%9D%E3%82%81%E3%81%A6%E3%81%AE%E3%82%B9%E3%82%AD%E3%83%AB%E9%96%8B%E7%99%BA)
