@@ -1,12 +1,6 @@
 ### GoでAlexaスキルを開発
-Alexaとしりとりゲームしましょう。
+[Alexaとしりとりゲームするスキルの要件定義](https://github.com/monstar-lab/amazon-echo-shiritori/wiki/%E8%A6%81%E4%BB%B6%E5%AE%9A%E7%BE%A9)
 
-### 気づいたところ
-- AlexaがIntentを間違ってしまう
-- 返答単語を聞き取れない（別の単語を聞こえしまう）
-- 「あ」が末尾になる単語を返答するとスロットvalueとして取れない
-- SessionEndedRequestの場合Alexaのコンソールテストシミュレータは返したレスポンスを正しく取得できるが、表示できない
-
 ### スキルルール
 - スキル呼び出し名  
  「しりとりスキル」
@@ -31,8 +25,6 @@ Alexaとしりとりゲームしましょう。
 
 - スキルを使う方法(イメージ図)  
     <img src="https://github.com/monstar-lab/amazon-echo-shiritori/wiki/images/image.png" width= "400px"/>
-
-  
 
 ### 今回使う技術
 - Go
@@ -61,7 +53,7 @@ Alexaとしりとりゲームしましょう。
 
 
 ### 事前に知るべき、参考になること
-- [Alexa](https://github.com/monstar-lab/amazon-echo-shiritori/wiki/Alexa)
+- [Alexaについて](https://github.com/monstar-lab/amazon-echo-shiritori/wiki/Alexa)
     - 用語
     - 基本概念
     - 参考になれるサイト紹介
@@ -109,6 +101,14 @@ Alexaとしりとりゲームしましょう。
     
 ### シーケンス図
 - [シーケンス図](https://github.com/monstar-lab/amazon-echo-shiritori/wiki/images/sequence.pdf)
+
+### 気づいたところ
+- AlexaがIntentを間違ってしまう
+- 返答単語を聞き取れない（別の単語を聞こえしまう）
+- 「あ」が末尾になる単語を返答するとスロットvalueとして取れない
+- SessionEndedRequestの場合Alexaのコンソールテストシミュレータは返したレスポンスを正しく取得できるが、音声は正しくない  
+    <img src="https://github.com/monstar-lab/amazon-echo-shiritori/wiki/images/error1.png" height= "400px"/>
+    <img src="https://github.com/monstar-lab/amazon-echo-shiritori/wiki/images/error2.png" height= "400px"/>
 
 ### 簡単のAlexaスキル開発サンプル(Go)
 - [参考](https://github.com/monstar-lab/amazon-echo-shiritori/wiki/Go%E3%81%A7AlexaSkill%E9%96%8B%E7%99%BA)
