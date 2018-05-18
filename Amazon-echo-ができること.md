@@ -1,1 +1,3 @@
 - [echoできること](https://yuki-no-yabo.com/what-is-amazon-echo/)
+- 事例
+    - [みずほ](https://www.amazon.co.jp/gp/product/B076J7W69N)
